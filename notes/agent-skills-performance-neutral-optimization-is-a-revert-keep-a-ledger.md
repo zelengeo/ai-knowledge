@@ -4,6 +4,7 @@ type: technique
 status: inbox
 evidence: T1
 sources:
+  - https://chszlab.github.io/AgenticAlgorithmEngineering/
   - https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md
   - https://github.com/addyosmani/agent-skills/blob/main/agents/web-performance-auditor.md
 tags: [agent-skills, performance, benchmarks, web-vitals, measurement, review]
@@ -35,6 +36,8 @@ Rationalizations rebutted: "it didn't help much but it doesn't hurt" (you pay ma
 ## Evidence
 
 Read from the skill. Thresholds are the published Core Web Vitals values. The claim that 100ms delays affect conversion is stated without a citation. No data on how often agents keep neutral changes; the rule is a prescription.
+
+The [Agentic Algorithm Engineering reference](https://chszlab.github.io/AgenticAlgorithmEngineering/) adds a useful check to the ledger. Record the predicted direction and approximate size of the change before measuring it, then keep one numbered patch per accepted hypothesis. This makes a mistaken prediction visible even when the final metric improves.
 
 ## Open questions
 

@@ -9,8 +9,14 @@ sources:
 tags: [pocock-skills, engineering, tickets, planning]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-22
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-22
+  method: version-check
+  evidence_after: T1
+  notes: Both source links responded. This note covers 1.2.3 and the latest release is 1.3.2. Recheck the procedure before relying on it.
 ---
 
 `/to-tickets` breaks a spec, plan or the current conversation into tickets, each a vertical slice through every layer that can be demoed alone and fits one fresh context window, each declaring the tickets that block it. On a real tracker the edges are native blocking links and sub-issues; locally they are one file per ticket under `.scratch/<feature>/issues/<NN>-<slug>.md`.

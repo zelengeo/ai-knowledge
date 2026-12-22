@@ -9,8 +9,14 @@ sources:
 tags: [pocock-skills, productivity, discovery, stakeholders]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-22
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-22
+  method: version-check
+  evidence_after: T1
+  notes: Both source links responded. This note covers 1.2.3 and the latest release is 1.3.2. Recheck the procedure before relying on it.
 ---
 
 `/to-questionnaire` turns a decision blocked on knowledge in someone else's head into a Markdown discovery questionnaire. It asks two things (who it is going to, what you need back) and aims every question at the gap. Output lands at `to-questionnaire-<slug>.md` in the current directory; delivery is yours.
