@@ -9,8 +9,14 @@ sources:
 tags: [pocock-skills, productivity, communication, leading-words]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-22
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-22
+  method: version-check
+  evidence_after: T1
+  notes: Both source links responded. This note covers 1.2.3 and the latest release is 1.3.2. Recheck the procedure before relying on it.
 ---
 
 `/wait-what` is a three-line skill. Typing it tells the agent comprehension failed here; it re-pitches what it just said with a little context, in ASD-STE100 Simplified Technical English, using the ubiquitous language from `CONTEXT.md` (following `CONTEXT-MAP.md` when there is more than one).
