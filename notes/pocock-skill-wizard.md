@@ -9,8 +9,14 @@ sources:
 tags: [pocock-skills, engineering, setup, secrets, human-in-the-loop]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-24
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-24
+  method: version-check
+  evidence_after: T1
+  notes: Both links responded. Version 1.3.2 changes cursor editing and value quoting in the template described for 1.2.3.
 ---
 
 `wizard` scopes a manual procedure (third-party dashboards, credentials, CI secrets, a one-off migration or cutover), confirms an ordered stage list with you, then authors stages onto a fixed `template.sh` library that opens URLs, captures values with hidden entry, upserts `.env`, writes `gh secret` / `gh variable`, and summarises what it could not do. Captured secrets never enter the model's context.

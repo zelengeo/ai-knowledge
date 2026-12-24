@@ -9,8 +9,14 @@ sources:
 tags: [agents-md, hooks, architecture, claude-code]
 applies_to: []
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-24
 verified_by: agent
+validation:
+  verdict: unverified
+  checked: 2026-12-24
+  method: link-check
+  evidence_after: T2
+  notes: Both URLs responded. The original has a subscriber gate and the public quotation preserves the hook account, so the practice remains unverified.
 ---
 
 When an agent keeps bypassing a convention (here: calling observability modules directly instead of the project's diagnostics library), a deterministic pre-commit hook that scans the diff, fails the commit, and prints a prompt telling the agent what to use instead got compliance to "ten out of ten", where editing AGENTS.md left a drift that returned. Instructions are probabilistic; a failing check is not.

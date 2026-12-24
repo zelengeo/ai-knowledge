@@ -9,8 +9,14 @@ sources:
 tags: [pocock-skills, productivity, writing, skills-authoring, context-engineering]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-24
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-24
+  method: version-check
+  evidence_after: T1
+  notes: Both links responded. The note targets 1.2.3 and the latest release is 1.3.2, so the version binding needs review.
 ---
 
 `writing-for-agents` is the reference for any text an agent reads: skills, `AGENTS.md` / `CLAUDE.md`, specs, tickets, runtime prompts. Its levers are context pointers, information hierarchy with progressive disclosure, completion criteria, leading words, and pruning (single source of truth, relevance, the no-op test). The skill-only mechanics live in `SKILL-MECHANICS.md`.
