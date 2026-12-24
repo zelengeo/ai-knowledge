@@ -11,8 +11,14 @@ sources:
 tags: [pocock-skills, engineering, productivity, workflow, overview]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-24
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-24
+  method: version-check
+  evidence_after: T1
+  notes: All four links responded. The 1.2.3 workflow predates the 1.3.2 change requiring the router to inspect the relevant skill before advising.
 ---
 
 The 25 promoted skills in `mattpocock-skills` 1.2.3 arrange into one main flow, three on-ramps, two vocabulary references and a set of standalones. The router `/ask-matt` carries the map; each skill has a note in this repo. Upstream is at 1.3.1, which adds three skills and removes one (see below).

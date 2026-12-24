@@ -9,8 +9,14 @@ sources:
 tags: [pocock-skills, engineering, planning, issue-tracker]
 applies_to: [mattpocock-skills@1.2.3]
 added: 2026-10-16
-last_verified: 2026-10-16
+last_verified: 2026-12-24
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-24
+  method: version-check
+  evidence_after: T1
+  notes: Both links responded. Version 1.3.2 changes ticket labels, research PR handling and subagent context since the 1.2.3 baseline.
 ---
 
 `/wayfinder` takes an effort too large for one agent session, names its destination, and builds a map (one `wayfinder:map` issue with child decision tickets) that is resolved one ticket per session until nothing is left to decide. It plans; it does not build. A cleared map goes to `/to-spec #<map_issue>`.
