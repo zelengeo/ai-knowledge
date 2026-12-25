@@ -10,8 +10,15 @@ sources:
 tags: [aihero, pocock-skills, grilling, domain-modeling, planning]
 applies_to: [mattpocock-skills@1.3]
 added: 2026-10-16
-last_verified: 2026-10-19
+last_verified: 2026-12-25
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-25
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/mattpocock/skills/releases/tag/v1.3.2
+  notes: All three sources responded. The 1.3 baseline predates v1.3.2 changes to question wording and fresh context for delegated work in grilling.
 ---
 
 `/grill-with-docs` is the stateful entry to the Pocock build chain: the `grilling` interview pointed at a repo, with `domain-modeling` writing settled vocabulary to `GLOSSARY.md` the moment a term resolves and an ADR under `docs/adr/` only when a decision is hard to reverse, surprising without context, and a real trade-off. Most decisions meet none of those gates, so most of a session's output lives only in the context window. Per-skill detail belongs in [pocock-skill-grill-with-docs](pocock-skill-grill-with-docs.md).

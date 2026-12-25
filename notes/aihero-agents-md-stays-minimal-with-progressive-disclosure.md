@@ -11,8 +11,15 @@ sources:
 tags: [aihero, agents-md, context-engineering, progressive-disclosure]
 applies_to: []
 added: 2026-10-16
-last_verified: 2026-10-19
+last_verified: 2026-12-25
 verified_by: agent
+validation:
+  verdict: unverified
+  checked: 2026-12-25
+  method: link-check
+  evidence_after: T2
+  primary_source: https://arxiv.org/html/2602.11988v3
+  notes: All four sources responded. In CTXbench, Codex with GPT-5.2 averaged $0.57 per task with generated instructions and $0.38 without them (Table 2).
 ---
 
 Every line of `AGENTS.md` loads on every request, competes for a finite instruction budget, and rots as paths change, so Matt Pocock's rule is to keep the root file to a one-sentence project description, the package manager if not npm, and non-standard build or typecheck commands, then link out to domain files (`docs/TYPESCRIPT.md`), nested `AGENTS.md` in monorepo packages, and skills. His own `CLAUDE.md` is one line about running on WSL. He also argues `claude /init` output (command listings, architecture, file references, patterns) is either discoverable from source or will go stale, and should be deleted.

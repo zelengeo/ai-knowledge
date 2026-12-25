@@ -9,8 +9,15 @@ sources:
 tags: [aihero, pocock-skills, code-review, quality]
 applies_to: [mattpocock-skills@1.3, claude-code@2.x]
 added: 2026-10-16
-last_verified: 2026-10-19
+last_verified: 2026-12-25
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-25
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/mattpocock/skills/releases/tag/v1.3.2
+  notes: Both sources responded. Since the 1.3 baseline, v1.3.2 changes standards discovery and requires foreground reviewers with fresh context.
 ---
 
 `/code-review <fixed-point>` diffs `<fixed-point>...HEAD` and runs two subagents that never see each other: Standards (does the code follow this repo's documented conventions, with a twelve-smell Fowler baseline underneath) and Spec (does it do what the issue or spec asked). Every finding must cite a rule, a smell plus hunk, or a spec line. The report ends with a worst issue per axis and no overall winner, so a passing axis cannot hide a failing one. Per-skill detail belongs in [pocock-skill-code-review](pocock-skill-code-review.md).
