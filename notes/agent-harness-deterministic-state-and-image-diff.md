@@ -8,8 +8,14 @@ sources:
 tags: [harness, context-engineering, game-dev, evals, claude-code]
 applies_to: []
 added: 2026-10-16
-last_verified: 2026-10-19
+last_verified: 2026-12-25
 verified_by: agent
+validation:
+  verdict: unverified
+  checked: 2026-12-25
+  method: link-check
+  evidence_after: T2
+  notes: The source describes replaying saved state and scoring visual changes with odiff. The claimed necessity of this workflow has no comparative test.
 ---
 
 Kyle Kukshtel's write-up of his "Your Game Is A Harness" talk argues that agents fail on games because most of a game is opaque to them, and gives a procedure to make the app legible: deterministic state the agent can reach from scratch every time, a typed command interface so it can drive the app without recompiling, and screenshots scored by image diff so each turn has a number to move. The pattern transfers to any stateful app with visual output.

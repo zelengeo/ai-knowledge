@@ -12,8 +12,15 @@ sources:
 tags: [aihero, pocock-skills, course, map]
 applies_to: [mattpocock-skills@1.3]
 added: 2026-10-16
-last_verified: 2026-10-19
+last_verified: 2026-12-25
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-25
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/mattpocock/skills/releases/tag/v1.3.2
+  notes: All five pages responded. The 1.3 course map predates v1.3.2 changes to skill routing, tracker setup and the handoff from implementation to review.
 ---
 
 "AI Skills for Real Engineers" is the name Matt Pocock gives both the skill set (`mattpocock/skills`, plugin `mattpocock-skills`) and the free seven-lesson email course that walks it. What the course delivers, per the public skill pages, is a single idea-to-ship chain the router skill calls the main flow, two detours, and an on-ramp for unattended execution. The lesson pages themselves were not reachable on 2026-10-16 (see Evidence), so this map ties each lesson topic to the public page that documents the same skill and to the repo notes built from it.
