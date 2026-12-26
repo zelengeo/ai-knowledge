@@ -9,8 +9,15 @@ sources:
 tags: [claude-code, tmux, worktree, unattended]
 applies_to: [claude-code@2.1.x]
 added: 2026-10-19
-last_verified: 2026-10-19
+last_verified: 2026-12-26
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-26
+  method: version-check
+  evidence_after: T1
+  primary_source: https://code.claude.com/docs/en/cli-reference
+  notes: Both links responded. Claude Code v2.1.358 fits 2.1.x and the CLI reference confirms the worktree requirement and classic tmux option. The guide's timing advice remains untested.
 ---
 
 `claude --worktree [name] --tmux` starts Claude Code in a new git worktree with its own tmux session. For scripting an agent pane you already run in tmux, send text with `send-keys -l`, wait, then send Enter as a separate call.

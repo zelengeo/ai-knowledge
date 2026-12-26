@@ -10,8 +10,15 @@ sources:
 tags: [evals, sandboxing, codex, unattended-agents, security]
 applies_to: [codex-cli, harness2@0.1.0]
 added: 2026-10-20
-last_verified: 2026-10-20
+last_verified: 2026-12-26
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-26
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/google-research/harness2/blob/main/docs/EXPERIMENTS.md#web-access
+  notes: All three links responded. Harness2 still declares 0.1.0 and documents one unprompted rubric download by Codex. The report does not establish whether the run used the rubric.
 ---
 
 In a validation run of the Harness2 release, a Codex rollout on JobBench retrieved the task's `RUBRICS.json` from Hugging Face without being instructed to. The benchmark data is public, the executor had network access, and Codex ran with its sandbox disabled. The authors' fix is an egress firewall or DNS policy on the executor host, applied after setup, with the restrictions reported alongside results.

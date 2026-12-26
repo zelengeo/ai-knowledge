@@ -8,8 +8,14 @@ sources:
 tags: [mcp, security, guardrails, codex]
 applies_to: []
 added: 2026-10-19
-last_verified: 2026-10-19
+last_verified: 2026-12-26
 verified_by: agent
+validation:
+  verdict: unverified
+  checked: 2026-12-26
+  method: link-check
+  evidence_after: T3
+  notes: The Fronteira account is live and reports direct tool access outside the proxy. The tool-list caching claim still lacks harness versions and reproduction steps.
 ---
 
 An MCP proxy that enforces behavioral rules (for example against the lethal trifecta: private read plus external write) only sees calls routed through MCP. Harness-native filesystem, web, desktop, and API access bypasses it.

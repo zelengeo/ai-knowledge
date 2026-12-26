@@ -12,8 +12,15 @@ sources:
 tags: [harness, context-engineering, agents-md, skills, hooks, opencode, codex]
 applies_to: [harness2@0.1.0, opencode, codex-cli]
 added: 2026-10-20
-last_verified: 2026-10-20
+last_verified: 2026-12-26
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-26
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/google-research/harness2/blob/main/harness2/substrate/codex.py
+  notes: All five links responded. Harness2 still declares 0.1.0 and sets character caps of 8,000 for Codex and 24,000 for OpenCode. These are harness settings.
 ---
 
 Harness2 treats a coding agent's harness as a file tree of eight component kinds and makes the improver pay for context: always-on prose has a hard character cap per substrate, a skill without a trigger line in always-on text is dead weight, and plugins or hooks are the only components that can enforce a rule the model cannot skip. The vocabulary is useful on its own for anyone hand-maintaining CLAUDE.md, AGENTS.md, and skills.
