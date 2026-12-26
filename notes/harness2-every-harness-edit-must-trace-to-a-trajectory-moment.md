@@ -9,8 +9,15 @@ sources:
 tags: [harness, context-engineering, agents-md, evals, prompt-engineering]
 applies_to: []
 added: 2026-10-20
-last_verified: 2026-10-20
+last_verified: 2026-12-26
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-26
+  method: link-check
+  evidence_after: T1
+  primary_source: https://github.com/google-research/harness2/blob/main/harness2/core/prompts.py
+  notes: Both links responded. The prompts allow KEEP_BASE and the context builder asks for a trajectory moment for each change. The effect of that rule in isolation remains unmeasured.
 ---
 
 Harness2's improver prompts encode a discipline for editing an agent's instructions that transfers to hand-editing CLAUDE.md or a skill: every edit must name the run and the moment it would have changed, edits are ranked by the kind of evidence behind them, a defect seen in one of k runs is noise, and leaving the harness alone is a real outcome rather than a failure.
