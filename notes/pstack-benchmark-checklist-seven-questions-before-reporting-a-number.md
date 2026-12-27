@@ -10,8 +10,15 @@ sources:
 tags: [pstack, performance, benchmarks, evals, verification]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-27
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-27
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/benchmark-checklist/SKILL.md
+  notes: All three sources responded. The 0.15.51 checklist drops a playbook reference since 0.15.28 and retains the seven questions and five alternating runs per side.
 ---
 
 pstack's `benchmark-checklist` makes an agent write the claim it expects to ship before measuring ("export is 30% faster at p50 on the 60k-row dataset"), then test that sentence with seven questions answered from runs, not from reading the code. A verdict is inconclusive when the limiter cannot be named, a side ran untuned, or errors and "did it happen" were not checked. The same discipline applies to eval numbers through the `explain-the-number` principle.

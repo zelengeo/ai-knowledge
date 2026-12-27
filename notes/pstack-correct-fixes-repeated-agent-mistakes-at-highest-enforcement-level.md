@@ -10,8 +10,15 @@ sources:
 tags: [pstack, agents-md, hooks, lint, architecture, enforcement]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-27
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-27
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md
+  notes: All three sources responded. The plugin advanced from 0.15.28 to 0.15.51 with identical correct skill text at both revisions.
 ---
 
 pstack's `correct` skill assumes every contributor is an agent that sees only the files it opened, copies the nearest example, and takes the shortest path that compiles. It mines commits, reverts, review comments and workaround comments for mistake classes (a class counts after two occurrences), then fixes each at the highest level that works: remove the possibility with architecture (one owner per state, one supported way, hide internals so the wrong import fails); make the bad state unwritable with types; add a lint or CI check whose error names the file, type or function to use instead; fix or delete tests that pass when behaviour breaks; and write docs or agent rules last, only for judgment calls, because nothing fails when an agent skips them.

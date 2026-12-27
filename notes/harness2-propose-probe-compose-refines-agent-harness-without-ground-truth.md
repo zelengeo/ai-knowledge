@@ -13,8 +13,15 @@ sources:
 tags: [harness, context-engineering, evals, opencode, codex, skills, self-improvement]
 applies_to: [harness2@0.1.0]
 added: 2026-10-20
-last_verified: 2026-10-20
+last_verified: 2026-12-27
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-27
+  method: primary-source
+  evidence_after: T1
+  primary_source: https://github.com/google-research/harness2/blob/main/harness2/core/recursion.py
+  notes: All six sources responded and the manifest still lists 0.1.0. The code and experiment guide support the proposal, probe and composition sequence, but the reported gains remain unreproduced.
 ---
 
 Harness2 (Google Research, Apache 2.0, released with arXiv 2610.14224) keeps model weights fixed and edits the files around the model instead: system prompt, memory, skills, scripts, subagents, plugins. It does so on a task it has never seen and without a grader, by comparing full trajectories of the unmodified harness against trajectories of candidate edits, then composing one harness from the contrasts. The authors report a single step lifts GLM-5 and Gemini 3.5 Flash over their base harnesses on three professional benchmarks; the gains are self-reported and not reproduced here.
