@@ -9,8 +9,15 @@ sources:
 tags: [pstack, code-review, verification, risk]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-27
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-27
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/blast-radius/SKILL.md
+  notes: Both sources responded. The 0.15.51 skill removes two references to the why skill since 0.15.28 and retains the five levels of evidence.
 ---
 
 pstack's `blast-radius` rejects the written risk analysis as the deliverable ("it reads as convincing whether or not it's true") and replaces it with one proven fact: most risky-looking changes are safe because of a single property, so find that property, then write a script or test that imports the real library and calls the exact function, and paste what happened. Each supporting fact carries its rung on a five-step ladder: you said so; you pointed at a `file:line`; you walked the failure path and it does not reach; you ran it; you reproduced it in the running app.

@@ -10,8 +10,15 @@ sources:
 tags: [pstack, subagents, parallelism, prototype, design]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-27
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-27
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/arena/SKILL.md
+  notes: All three sources responded. Compared with 0.15.28, pstack 0.15.51 changes the default runners, excludes the known parent vendor from judging and records skipped checks.
 ---
 
 pstack's `arena` runs the same prompt against N subagents (default one Opus, one Grok), each writing to its own worktree, then picks a base by scoring every candidate against a rubric fixed before fan-out, compared with an independent cross-judge on a different model family, and grafts at most a few parts from the losers into the base by hand. Convergence means ship the consensus; wild divergence means the prompt was under-specified, so reframe and rerun rather than average.
