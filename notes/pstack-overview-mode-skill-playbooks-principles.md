@@ -12,8 +12,15 @@ sources:
 tags: [pstack, skills, cursor, claude-code, multi-model, overview]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-28
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-28
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/tree/main/pstack
+  notes: All five links responded. Cursor and the mirror report 0.15.51 with 22 playbooks and Fable, Opus and Gemini panel defaults in place of the 0.15.28 lineup.
 ---
 
 `backnotprop/pstack` is a mirror of `cursor/plugins/pstack`, Lauren Tan's ("poteto", Cursor, React core team) skill pack, with Cursor-only instructions rewritten so the skills run in Claude Code, Codex, Pi and OpenCode. The primary source is the Cursor repo; the mirror adds an install path (`skills` CLI) and a harness-mapping section. Treat it as a second upstream skill collection next to the Pocock skills, with a different philosophy: no planning skills, one routing "mode" skill, and multi-model subagent panels (Opus plus Grok by default).

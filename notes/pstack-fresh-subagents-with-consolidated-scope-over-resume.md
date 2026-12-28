@@ -10,8 +10,15 @@ sources:
 tags: [pstack, subagents, context-engineering, delegation]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-28
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-28
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md
+  notes: All three links responded. Version 0.15.51 retains the consolidated handoff and exception for costly state, adds a worker.md kickoff and omits the earlier explanation about lost directives.
 ---
 
 pstack's Subagents section makes fresh subagents the default for a fix round, a follow-up, a retry and the next queue item. The brief for the fresh agent consolidates the original task, every directive issued since, and the prior agent's report and branch. The stated reason is that interrupt-chained resumes silently drop directives, so a "done" summary from a resumed agent is not trusted. Resume only when the new work strictly needs state that lives in the agent and is costly to move: its local checkout, uncommitted changes, or a process it still runs (dev server, simulator, PR watcher). A role such as PR owner outlives its agent; the next round gets a fresh one.

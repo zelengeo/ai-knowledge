@@ -10,8 +10,15 @@ sources:
 tags: [pstack, skills, context-engineering, progressive-disclosure, routing]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-28
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-28
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md
+  notes: All three links responded. Version 0.15.51 lists 22 playbooks without Orchestrate and still copies steps first, but the mode file drops the explicit verbatim and skipped-step rules.
 ---
 
 pstack's `poteto-mode` is one user-invoked skill that does three things at task start: match the request to one of 23 playbooks and open a todo list whose first items are that playbook's steps copied verbatim (a skipped step stays listed with `skip: <reason>`), route to other skills from a fixed trigger list, and hold an inline one-line-per-principle index whose leaves are separate `principle-*` skills the agent must read before it may cite them.

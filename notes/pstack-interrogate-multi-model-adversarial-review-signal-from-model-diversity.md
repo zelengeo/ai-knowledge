@@ -9,8 +9,15 @@ sources:
 tags: [pstack, code-review, multi-model, subagents, verification]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-28
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-28
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md
+  notes: Both links responded. Version 0.15.51 replaces the 0.15.28 agreement map and four buckets with a failing run per finding, an independent rerun against intent and a count of rejected findings.
 ---
 
 pstack's `interrogate` spawns one reviewer per configured model (defaults: `claude-opus-5-5-xhigh` and `grok-4.7-xhigh-fast`), each read-only, each given the same intent paragraph, diff, rubric and code-quality lens, then has the parent act as lead reviewer and sort every finding into four buckets. The skill states that the adversarial signal comes from using different models, not from assigning personas, and that findings two or more models raised independently are the highest signal. Nothing is auto-applied.
