@@ -10,8 +10,15 @@ sources:
 tags: [pstack, verification, skills, testing, e2e]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-28
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-28
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md
+  notes: All three links responded. The 0.15.28 and 0.15.51 generator texts match, including the requirement to check that evidence survives cleanup.
 ---
 
 pstack's `create-verification-skill` writes `<skills>/verify-<app>/SKILL.md` for the current repo so a later agent, reading it cold mid-task, can start the real app, drive one user path, capture evidence, and tear down. The generator interviews the codebase rather than the user, seeds a feature map with one file per user-facing feature, and is not a deliverable until its own instructions have been run once end to end with the evidence surviving cleanup.

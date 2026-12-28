@@ -413,3 +413,9 @@
 {"id":"hn:51067587","date":"2026-12-27","verdict":"drop","rule":"D4","reason":"The annual Ask HN thread collects personal learning goals without an agent workflow or outcome."}
 {"id":"hn:51063238","date":"2026-12-27","verdict":"drop","rule":"D4","reason":"The Ask HN discussion debates whether to read generated code without a review procedure or a measured comparison."}
 {"id":"hn:51061881","date":"2026-12-27","verdict":"drop","rule":"D4","reason":"The Tell HN discussion about demand for generated projects offers no agent experiment or concrete post-mortem."}
+{"id":"simonwillison:https://simonwillison.net/2026/Dec/27/git-repos-static/","date":"2026-12-28","verdict":"drop","rule":"off-topic","reason":"The post describes static hosting of Git repositories without an agent workflow."}
+{"id":"simonwillison:https://simonwillison.net/2026/Dec/27/hn-51072289/","date":"2026-12-28","verdict":"drop","rule":"D4","reason":"Willison reposts a forum comment with an example refactoring prompt but no concrete diff, test result or independent source."}
+{"id":"hn:51062079","date":"2026-12-28","verdict":"drop","rule":"D3","reason":"The anecdote compares agent findings across different access conditions without a shared task, reproducible setup or supporting results."}
+{"id":"hn:51076993","date":"2026-12-28","verdict":"drop","rule":"D4","reason":"The thread speculates about coordinated AI advocacy on Hacker News without evidence about coding practice."}
+{"id":"hn:51073954","date":"2026-12-28","verdict":"drop","rule":"D4","reason":"The discussion seeks projects with no AI contributions and offers no evaluation of an agent workflow."}
+{"id":"lobsters-ai:https://lobste.rs/s/cpcpn4","date":"2026-12-28","verdict":"drop","rule":"off-topic","reason":"ShardStow measures compression and device performance without evaluating the coding assistance mentioned in the feed."}
