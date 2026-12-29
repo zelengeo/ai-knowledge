@@ -419,3 +419,7 @@
 {"id":"hn:51076993","date":"2026-12-28","verdict":"drop","rule":"D4","reason":"The thread speculates about coordinated AI advocacy on Hacker News without evidence about coding practice."}
 {"id":"hn:51073954","date":"2026-12-28","verdict":"drop","rule":"D4","reason":"The discussion seeks projects with no AI contributions and offers no evaluation of an agent workflow."}
 {"id":"lobsters-ai:https://lobste.rs/s/cpcpn4","date":"2026-12-28","verdict":"drop","rule":"off-topic","reason":"ShardStow measures compression and device performance without evaluating the coding assistance mentioned in the feed."}
+{"id":"hn:51099141","date":"2026-12-29","verdict":"keep","rule":"K1","tier":"T1","note":"notes/claude-code-telemetry-opt-outs-treat-zero-differently.md","reason":"The metadata report led to Anthropic’s CLI reference, which confirms different opt-out semantics for zero values but does not establish the reported collection."}
+{"id":"hn:51094636","date":"2026-12-29","verdict":"drop","rule":"off-topic","reason":"Stem Fission separates audio stems and supplies no coding-agent workflow or evaluation."}
+{"id":"hn:51092820","date":"2026-12-29","verdict":"drop","rule":"D1","reason":"The author predicts a return to lighter coding assistance without a method for measuring comprehension or review quality."}
+{"id":"hn:51089986","date":"2026-12-29","verdict":"drop","rule":"D4","reason":"The post reacts to forum sentiment about AI and jobs without a coding procedure or evidence."}

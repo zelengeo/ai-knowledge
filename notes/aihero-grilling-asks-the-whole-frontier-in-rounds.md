@@ -10,8 +10,15 @@ sources:
 tags: [aihero, pocock-skills, grilling, planning]
 applies_to: [mattpocock-skills@1.3]
 added: 2026-10-16
-last_verified: 2026-10-23
+last_verified: 2026-12-29
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-29
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/mattpocock/skills/v1.3.2/skills/productivity/grilling/SKILL.md
+  notes: All three sources responded. In 1.3.2 a yes accepts the recommendation and delegated fact checks start with fresh context, so the workaround for inverted questions needs review.
 ---
 
 `grilling` models a plan as a design tree and asks, each round, every decision whose prerequisites are settled (the frontier), with a recommended answer on its own line so a round can be answered by number. Facts the environment can settle go to a subagent instead of the human; decisions wait for the human. The session ends on an empty frontier plus an explicit confirmation of shared understanding. The vendor's rough figure: thirteen questions in about three rounds. Per-skill detail belongs in [pocock-skill-grilling](pocock-skill-grilling.md).

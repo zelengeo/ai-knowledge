@@ -9,8 +9,15 @@ sources:
 tags: [pstack, writing, prose, skills, writing-for-agents]
 applies_to: [pstack@0.15.28]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-29
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-29
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/cursor/plugins/aa9d1df/pstack/skills/unslop/SKILL.md
+  notes: Both sources responded. Version 0.15.51 shortens the text but retains the same 28 rule IDs and gaps as 0.15.28.
 ---
 
 pstack's `unslop` is an edit pass over any text, including the agent's reply, against about 30 numbered patterns. The numbers are stable ids other skills cite ("unslop rule 14"), and a removed rule leaves a gap rather than renumbering. The mode skill requires the reply to be written clean as drafted, on the ground that a cleanup pass after drafting does not remove the patterns.
