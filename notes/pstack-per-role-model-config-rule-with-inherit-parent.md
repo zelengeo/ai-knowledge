@@ -11,8 +11,15 @@ sources:
 tags: [pstack, claude-code, subagents, models, configuration]
 applies_to: [pstack@0.15.28, claude-code@2.1.x]
 added: 2026-10-21
-last_verified: 2026-10-21
+last_verified: 2026-12-29
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-29
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/cursor/plugins/aa9d1df/pstack/skills/setup-pstack/SKILL.md
+  notes: All four sources responded. Version 0.15.51 replaces unlimited with large, caps effort at xhigh and adjusts each role relative to its default while retaining inherit-parent.
 ---
 
 pstack keeps every model decision out of the skills and in one file with one line per role (`feature, refactoring`, `bug-fix`, `judgment and prose`, `hardest tasks`, `swarm workers`, `arena runners`, `interrogate reviewers`, and so on), plus a `# budget` line that sets the effort token for every real slug. Each skill reads its role line and falls back to a stated default when the line is missing. The aliases `inherit-parent` and `auto` mean "omit the subagent `model`, run on the parent chat model", which is how a user without a second model family still runs every skill. In Claude Code the file is `~/.claude/rules/pstack-models.md`; the Claude Code docs confirm that personal rules under `~/.claude/rules/` load into every project on the machine.

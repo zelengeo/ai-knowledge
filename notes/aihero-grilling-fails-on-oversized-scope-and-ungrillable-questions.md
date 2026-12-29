@@ -9,8 +9,14 @@ sources:
 tags: [aihero, pocock-skills, grilling, context-engineering, planning]
 applies_to: []
 added: 2026-10-16
-last_verified: 2026-10-23
+last_verified: 2026-12-29
 verified_by: agent
+validation:
+  verdict: unverified
+  checked: 2026-12-29
+  method: link-check
+  evidence_after: T2
+  notes: Both sources responded and describe the prototype detour. The author gives no measured basis for a 120k-token cutoff, and this check did not test the practice.
 ---
 
 Matt Pocock's field guide to `/grill-me` and `/grill-with-docs` names the recurring failure modes: trying to talk through high-fidelity questions (layout, feel) that need something to react to; grilling a scope so large the session crosses into the "dumb zone", which he puts at about 120k tokens for current frontier models; answering "agreed" forty times; writing the spec in a fresh session and losing the decisions; and grilling with a small model, which lacks the parametric knowledge the interview relies on.
