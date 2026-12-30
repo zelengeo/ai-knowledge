@@ -8,8 +8,15 @@ sources:
 tags: [anthropic, skills, security, verification, evals, context-engineering, claude]
 applies_to: []
 added: 2026-10-23
-last_verified: 2026-10-23
+last_verified: 2026-12-30
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-30
+  method: primary-source
+  evidence_after: T1
+  primary_source: https://www.anthropic.com/research/attack-surface-reduction
+  notes: Anthropic describes three fresh contexts with short handoffs, dynamic confirmation and identical baseline results for default gates. This verifies the reported method only.
 ---
 
 Anthropic's Frontier Red Team ran Claude over 25 open-source projects (more than five million lines of C, C++, Java, PHP and Python) and reports 493 attack-surface issues. The reusable skill they built has a shape worth copying for any analysis skill: three passes, each starting with an empty context window plus a short handoff from the previous pass; an inventory of entry points built from the code; every finding confirmed by a dynamic trace of the program; and every proposed gate run against the project's own test suite plus a black-box regression suite, with modified builds required to give identical results. Anything that would change a non-default configuration is set aside for a human.

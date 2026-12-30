@@ -10,8 +10,15 @@ sources:
 tags: [aihero, hooks, claude-code, sandbox, afk]
 applies_to: [claude-code@2.x]
 added: 2026-10-16
-last_verified: 2026-10-23
+last_verified: 2026-12-30
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-30
+  method: primary-source
+  evidence_after: T2
+  primary_source: https://code.claude.com/docs/en/hooks
+  notes: Anthropic confirms that exit 2 blocks a Bash PreToolUse call and returns stderr to Claude. All three links responded, but command coverage and compliance were not tested.
 ---
 
 A `CLAUDE.md` line such as "use pnpm" lowers the odds of the wrong command but costs instruction budget on every task and guarantees nothing. A `PreToolUse` hook with a `Bash` matcher in `.claude/settings.json` runs a script that reads the tool input JSON on stdin, greps the command, and exits 2 with a message on stderr; the harness blocks the call and shows the agent the message, which it acts on. Matt Pocock ships the pattern as the `git-guardrails-claude-code` skill, blocking `git push`, `reset --hard`, `clean -f`, `branch -D`, `checkout .`, and `restore .` by default. This is the pre-execution counterpart of the git pre-commit approach in [precommit-hooks-enforce-conventions-on-agents](precommit-hooks-enforce-conventions-on-agents.md).

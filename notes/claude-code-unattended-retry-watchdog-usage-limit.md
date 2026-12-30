@@ -9,8 +9,15 @@ sources:
 tags: [claude-code, unattended, scheduling]
 applies_to: [claude-code@2.1.x]
 added: 2026-10-16
-last_verified: 2026-10-23
+last_verified: 2026-12-30
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-30
+  method: version-check
+  evidence_after: T1
+  primary_source: https://github.com/anthropics/claude-code/releases/tag/v2.1.305
+  notes: Both release entries confirm the additions within 2.1.x. The current reference documents conditional early rechecks but omits the original usage cap, so its behavior on 2.1.358 remains untested.
 ---
 
 Claude Code's unattended retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) will wait at a usage limit until it resets. Since v2.1.301, `CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS` caps that wait: a limit that resets further away than the cap ends the request instead of blocking the run. Since v2.1.305, `CLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MS` sets how often the wait rechecks the limit, so a limit lifted before its announced reset is noticed instead of waited out.
