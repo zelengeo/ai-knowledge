@@ -11,8 +11,15 @@ sources:
 tags: [claude-code, context-engineering, compaction, cost]
 applies_to: [claude-code@2.1.x]
 added: 2026-10-23
-last_verified: 2026-10-23
+last_verified: 2026-12-30
 verified_by: agent
+validation:
+  verdict: verified
+  checked: 2026-12-30
+  method: version-check
+  evidence_after: T1
+  primary_source: https://code.claude.com/docs/en/env-vars
+  notes: All four release pages responded. The current reference still requires 2.1.304 or later for suffixes, and 2.1.358 remains within 2.1.x.
 ---
 
 Setting `CLAUDE_CODE_AUTO_COMPACT_WINDOW=200k` on Claude Code before 2.1.304 silently gave a 100K window. Since 2.1.304 the variable accepts `k` and `M` suffixes like `--autocompact` and warns when a value is out of range or ignored. Four consecutive releases also removed causes of unneeded or repeated compaction, so a session that compacts more than expected on an older build is a version problem before it is a prompt problem.

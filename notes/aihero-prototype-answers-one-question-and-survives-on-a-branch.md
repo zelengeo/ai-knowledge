@@ -10,8 +10,15 @@ sources:
 tags: [aihero, pocock-skills, prototyping, planning]
 applies_to: [mattpocock-skills@1.3]
 added: 2026-10-16
-last_verified: 2026-10-23
+last_verified: 2026-12-30
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-30
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/mattpocock/skills/v1.3.2/skills/engineering/prototype/SKILL.md
+  notes: All three links responded. Version 1.3.2 retains the throwaway branch and issue pointer but explicitly permits scratch storage for a database question.
 ---
 
 `/prototype` writes code with no tests, no error handling beyond what runs, no abstractions, and no persistence, scoped to one question stated at the top. Two shapes: a logic question yields a single self-contained HTML file with a visible state panel and tabbed walkthroughs over a pure reducer module; a look-and-feel question yields several structurally different UI variants on one route behind a `?variant=` switch. The answer goes to main (commit message, ADR, or issue); the prototype goes to `prototype/<name>` as evidence and is never merged. Per-skill detail belongs in [pocock-skill-prototype](pocock-skill-prototype.md).
