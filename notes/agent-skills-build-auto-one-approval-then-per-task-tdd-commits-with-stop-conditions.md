@@ -9,8 +9,15 @@ sources:
 tags: [agent-skills, autonomous, afk, tdd, commits, claude-code, build]
 applies_to: [agent-skills@0.6.13]
 added: 2026-10-24
-last_verified: 2026-10-24
+last_verified: 2026-12-31
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-31
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/addyosmani/agent-skills/0.6.22/.claude/commands/build.md
+  notes: Version 0.6.22 accepts a root delta spec and stops on a missing or mismatched source spec in an existing plan. Both original links responded.
 ---
 
 `/build auto` removes the human stepping between tasks, not the verification: every task still earns a failing-then-passing test and its own commit, so any point is a clean rollback. It is agent-skills' version of an AFK loop, and its preconditions are the useful part.

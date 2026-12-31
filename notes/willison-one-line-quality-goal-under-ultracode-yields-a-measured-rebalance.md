@@ -8,8 +8,15 @@ sources:
 tags: [claude-code, ultracode, dynamic-workflows, evals, self-play, game-dev, vibe-coding]
 applies_to: [claude-code@2.x, claude-opus-5-5]
 added: 2026-10-23
-last_verified: 2026-10-23
+last_verified: 2026-12-31
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-31
+  method: version-check
+  evidence_after: T2
+  primary_source: https://platform.claude.com/docs/en/about-claude/models/overview
+  notes: The 1,200 games remain an agent-reported result for Opus 5.5. Anthropic now lists Opus 5.6 and the result has not been repeated here.
 ---
 
 Simon Willison gave Claude Code for Web, in Ultracode mode (dynamic workflows, a JavaScript script orchestrating many subagents), the prompt "This game isn't fun enough yet. Make it a LOT more fun." The run took from evening to late the next morning and returned a release whose notes report 1,200 AI-vs-AI test matches, with games still undecided after 25 minutes falling from 14% to 0.9% and comeback wins from 24% to 46%. The measured result came from the agent building and running an evaluation loop, not from anything in the prompt; the prerequisite was a game the agent could play against itself.
