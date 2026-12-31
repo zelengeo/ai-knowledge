@@ -8,8 +8,15 @@ sources:
 tags: [agent-skills, context, handoff, compaction, sessions, build]
 applies_to: [agent-skills@0.6.13]
 added: 2026-10-24
-last_verified: 2026-10-24
+last_verified: 2026-12-31
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-31
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/addyosmani/agent-skills/0.6.22/skills/context-engineering/SKILL.md
+  notes: Version 0.6.22 retains the five handoff items but replaces the fixed 75% trigger with a host-dependent limit. The skill link responded.
 ---
 
 The skill's reusable part is a handoff contract between sessions. A restart is safe at a completed task, not at an arbitrary token count, and the next session treats durable artifacts and the repository, never the previous conversation, as the source of truth. An external harness that automates exit and restart must preserve human approval gates and distinguish a completed task from a crashed process.

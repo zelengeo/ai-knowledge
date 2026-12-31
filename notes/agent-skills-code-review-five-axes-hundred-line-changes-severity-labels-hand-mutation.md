@@ -9,8 +9,15 @@ sources:
 tags: [agent-skills, code-review, google, mutation-testing, change-sizing]
 applies_to: [agent-skills@0.6.13]
 added: 2026-10-24
-last_verified: 2026-10-24
+last_verified: 2026-12-31
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-31
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/addyosmani/agent-skills/0.6.22/skills/code-review-and-quality/SKILL.md
+  notes: Version 0.6.22 retains the hand mutation and adds a clean checkout at the PR head before probes and a check for defects already in the base. Both sources responded.
 ---
 
 The skill is a compact restatement of Google's reviewer guide with three agent-specific additions: a hand mutation step to check that tests would catch a regression, a rule that AI-generated code needs more scrutiny not less, and a dependency-upgrade discipline (one package per change, read the changelog, review the lockfile diff).

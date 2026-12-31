@@ -9,8 +9,15 @@ sources:
 tags: [agent-skills, quality-gates, ci, hooks, coverage, autonomous, constraints]
 applies_to: [agent-skills@0.6.13]
 added: 2026-10-24
-last_verified: 2026-10-24
+last_verified: 2026-12-31
 verified_by: agent
+validation:
+  verdict: stale
+  checked: 2026-12-31
+  method: version-check
+  evidence_after: T1
+  primary_source: https://raw.githubusercontent.com/addyosmani/agent-skills/0.6.22/skills/constraint-driven-development/SKILL.md
+  notes: Version 0.6.22 clarifies that the example Stryker gate needs thresholds.break and the dependency scan has no severity cutoff. Both original links responded.
 ---
 
 The skill's premise: an agent writes more in an afternoon than you read that week, so the judgement must move out of your head into checks that run around the loop, with numbers you chose, firing close enough to the work that the agent fixes its own output. It produces one file at the repo root any harness can read, and its most useful parts are the placement rule and the list of ways an agent quietly lowers the bar.
